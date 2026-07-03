@@ -1,0 +1,182 @@
+This file contains raw text extracted from the source CV and cover letter.
+The portfolio layout is structured manually in create_portfolio.py using this source content.
+
+CV source: C:\Users\vimal\Downloads\VIMAL CHANDER.pdf
+
+--- Page 1 ---
+VIMAL CHANDER 
+B I O M E D I C A L E N G I N E ER 
+ 
+ 
+ 
+ 
+ 
+ 
+ CONTACT 
+ 
+ 
+ 
+ 
+SUMMARY 
+Dynamic Senior Research Fellow with 4.9 years at Christian Medical 
+College and Hospital , and a dedicated research scholar with 4 years 
+at IIT Madras . This individual specializes in Gait Analysis , Functional 
+Anthropometric measurements and Computational Neuroscience. 
+Proven expertise in Machine Learning, Computer Vision and 3D 
+Human Modeling, complemented by strong programming skills in C#, 
+Python, and MATLAB. Adept at driving innovative research and 
+fostering collaborative environments. 
+EDUCATION 
+PhD, Biomedical Engineering 
+IIT Madras , India 
+Expected in June 2027 
+ 
+MTech, Information Technology 
+Anna University , India 
+June 2014 
+ 
+BTech, Information Technology 
+Anna University , India 
+June 2010 
+ 
+ 
+ PROFESSIONAL EXPERIENCE 
+Project #1 
+Funding: Department of Biotechnology (DBT), India Title: Study of 
+Stimulus Router System using functional electrical stimulation in 
+rat model and its application with denervated sphincter. 
+Project Description: 
+Patient with spinal cord injury/stroke often require functional 
+electrical stimulation to regain control of the lost function. This 
+project uses novel approach to study the feasibility of stimulus 
+router system for deeply innervated nerve/muscle. During th e 
+tenure of the project, I have worked on the computational 
+neuroscience model to study the flow of current into the tissue 
+using MRI images of human model. Feasibility study in 
+hypothetical, animal and human model was performed. Simulated 
+model was compar ed with the theoretical understanding. 
+Environment: COMSOL Multi -Physics, Simpleware, Python, 
+Neuron Software, Octave / MATLAB, Ansys 
+ 
+ EXPERIENCE 
+Senior Research Fellow, Christian 
+Medical College and Hospital , 
+India 
+Oct 2017 – July 2022 
+ 
+Faculty, NIT Trichy , India 
+Aug 2016 – July 2017 +91-9944669133 
+mvimalchander@gmail.com 
+172, 13th, s treet, Swamy 
+Nagar, Otteri, Vellore – 
+632002, India
+
+--- Page 2 ---
+VIMAL CHANDER 
+B I O M E D I C A L E N G I N E ER 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SKILLS AND ABILITIES 
+1. Computational 
+Biomechanics ( Gait 
+Analysis ) 
+2. Machine Learning , 
+Computer Vision 
+3. Computational 
+Neuroscience 
+4. 3D Human Model and 
+Simulations (Comsol, 
+Simpleware, Ansys, 3D 
+slicer) 
+5. Programming: C#, Python, 
+Unity (XR), MatLab 
+ 
+ 
+ Project #2 
+Funding : DRDO, India 
+Title : Motion Capture System for Upper and Lower Limb 
+ Project Description: 
+Calculating kinematics and kinetics for the upper and lower limb 
+using 3D marker data. The lower and upper limb joint motions are 
+tracked using combination of cameras and a set of active or passive 
+markers for kinematic analysis. Inverse dynamics calculati ons are 
+performed on the kinematics and force -plate data for kinetic 
+analysis. Surface EMG from various lower and upper limb muscles 
+are captured to observe the activity of different muscle group 
+during a gait cycle or lifting task. 
+ 
+Environment: Visual Studio (.Net C#), PhaseSpace, Motion 
+Builder, Unity , DirectX 12 
+ 
+ Project # 3 
+Funding : ISRO - HSFC , India 
+Title : Measurement of functional Anthropometric 
+ Project Description: 
+This work focuses on developing reliable methods for measuring 
+and predicting human anthropometric parameters and evaluating 
+the variability in anthropometric data that influences human -
+centered design. It examines how differences in body dimensions 
+affect workplace design, including reach, clearance, functional 
+ability, postural support, vision, and comfort, as well as tool design 
+in terms of size, shape, weight, grip, and usability. The study also 
+emphasizes the use of anthropometric data, along with range of 
+motion and strength measurements, in biomechanical models to 
+improve accuracy in human movement and performance analysis. 
+In addition, it explores methods for deriving functional 
+anthropometric data from static measurements using 
+biomechanical and biok inematic modeling approaches . 
+ 
+Environment : Unity, Python, HTC Vive, IMU 
+ COURSE 
+CERTIFICATIONS 
+Machine Learning, 
+Stanford Online
+
+Cover letter source: C:\Users\vimal\Downloads\Vimal Chander Cover Letter.pdf
+
+--- Page 1 ---
+VIMAL CHANDER 
+B I O M E D I C A L E N G I N E ER 
+ am22d008@smail.iitm.ac.in +91-9944669133 
+Vimal Chander 
+Vellore, India 
+ 
+Dear Sir/Madam, 
+I am writing to express my interest in a suitable research or engineering position in the areas of biomedical 
+engineering, biomechanics, gait analysis, functional anthropometry, computer vision, and human 
+movement modelling . I am currently pursuing my PhD in Biomedical Engineering at IIT Madras, with 
+expected completion in June 2027, and I have professional research experience as a Senior Research Fellow 
+at Christian Medical College and Hospital, India. My academic and resea rch background has provided me 
+with strong expertise in computational biomechanics, functional anthropometric measurement, machine 
+learning, computer vision, computational neuroscience, and 3D human modelling . 
+ 
+During my research career, I have worked on multiple funded projects supported by national agencies 
+including DBT, DRDO, and ISRO -HSFC. My work has involved computational neuroscience modelling for 
+functional electrical stimulation, motion capture -based upper and lower limb kinematic and kinetic analysis, 
+inverse dynamics, surface EMG analysis, and the development of reliable methods for measuring and 
+predicting functional anthropometric paramet ers. I have also used tools such as COMSOL Multiphysics, 
+Simpleware, ANSYS, 3D Slicer, Unity, Python, C#, MATLAB, HTC Vive, and IMU -based systems for simulation, 
+analysis, and human movement assessment. 
+ 
+My current research interests are strongly aligned with human -centered design, biomechanical modelling , 
+gait analysis, and assistive or rehabilitation technologies. I am particularly interested in applying 
+anthropometric and biomechanical data to improve workplace design, tool design, postural support, 
+functional ability assessment, and movement performanc e analysis. My experience in integrating range of 
+motion, strength measurements, kinematics, kinetics, and computational models enables me to contribute 
+effectively to interdisciplinary research and development projects. 
+ 
+I believe my combination of biomedical engineering knowledge, programming skills, simulation experience, 
+and practical exposure to gait and anthropometric measurement systems makes me a strong candidate for 
+roles involving research, product development, cl inical biomechanics, human factors engineering, or 
+rehabilitation technology. I am confident that I can contribute meaningfully to your organization through 
+innovative research, technical problem -solving, and collaborative project execution. 
+ 
+Thank you for considering my application. I would welcome the opportunity to discuss how my experience 
+and skills can contribute to your team. 
+Sincerely, 
+Vimal Chander
